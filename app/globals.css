@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans:
+    "Inter", "Hind Siliguri", "Noto Sans Bengali", "Nirmala UI",
+    "SolaimanLipi", "Vrinda", system-ui, sans-serif;
+  --font-bn:
+    "Hind Siliguri", "Noto Sans Bengali", "Nirmala UI", "SolaimanLipi",
+    "Vrinda", system-ui, sans-serif;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 201, 40, 0.24), transparent 30rem),
+    linear-gradient(180deg, #fffaf2 0%, #ffffff 42%, #fff7e8 100%);
+  color: #191713;
+  font-feature-settings: "kern";
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #ffc928;
+  color: #191713;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+}
+
+p,
+li {
+  line-height: 1.65;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+label,
+input,
+select,
+textarea,
+.rounded-full,
+.rounded-button {
+  line-height: 1.35;
+}
+
+textarea {
+  line-height: 1.65;
+}
+
+.lang-bn body {
+  font-family: var(--font-bn);
+  line-height: 1.72;
+  letter-spacing: 0;
+}
+
+.lang-bn h1,
+.lang-bn h2,
+.lang-bn h3 {
+  line-height: 1.22;
+  letter-spacing: 0;
+}
+
+.lang-bn h4,
+.lang-bn h5,
+.lang-bn h6 {
+  line-height: 1.28;
+  letter-spacing: 0;
+}
+
+.lang-bn p,
+.lang-bn li {
+  line-height: 1.78;
+}
+
+.lang-bn button,
+.lang-bn a,
+.lang-bn label,
+.lang-bn input,
+.lang-bn select,
+.lang-bn textarea,
+.lang-bn .rounded-full,
+.lang-bn .rounded-button {
+  letter-spacing: 0;
+  line-height: 1.48;
+}
+
+.lang-bn .font-black {
+  font-weight: 800;
+}
+
+.lang-bn .text-xs,
+.lang-bn .text-\[11px\] {
+  line-height: 1.55;
+}
